@@ -41,19 +41,15 @@ Azure Cloud Operations Engineer with 4+ years supporting production Microsoft Az
 
 ## Technical expertise
 
-**Cloud and identity:** Azure, Entra ID, Azure Resource Manager, Azure Backup, Azure Key Vault
-
-**CI/CD and delivery:** Azure DevOps YAML and release pipelines, Azure Repos, Git, GitHub Actions, Bamboo
-
-**Containers and orchestration:** Docker, Kubernetes, Azure Kubernetes Service (AKS), Helm
-
-**Infrastructure as Code:** Terraform, ARM templates
-
-**Automation:** Ansible, Bash, PowerShell, Linux (RHEL / Ubuntu)
-
-**Observability:** Prometheus, Grafana, Alertmanager, Azure Monitor
-
-**Production engineering:** Incident triage, root cause analysis, change management, SLA reporting
+| Area | Stack |
+| --- | --- |
+| **Cloud and identity** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/azure/azure-original.svg" width="18" height="18" alt=""> Microsoft Azure &nbsp;?&nbsp; Microsoft Entra ID, Azure Resource Manager, Azure Backup |
+| **CI/CD and version control** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/azuredevops/azuredevops-original.svg" width="18" height="18" alt=""> Azure DevOps &nbsp;?&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/git/git-original.svg" width="18" height="18" alt=""> Git &nbsp;?&nbsp; YAML and release pipelines, Azure Repos |
+| **Containers and orchestration** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/docker/docker-original.svg" width="18" height="18" alt=""> Docker &nbsp;?&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/kubernetes/kubernetes-original.svg" width="18" height="18" alt=""> Kubernetes &nbsp;?&nbsp; Azure Kubernetes Service (AKS) |
+| **Infrastructure as code** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/terraform/terraform-original.svg" width="18" height="18" alt=""> Terraform &nbsp;?&nbsp; ARM templates |
+| **Automation and Linux** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/ansible/ansible-original.svg" width="18" height="18" alt=""> Ansible &nbsp;?&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/bash/bash-original.svg" width="18" height="18" alt=""> Bash &nbsp;?&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/redhat/redhat-original.svg" width="18" height="18" alt=""> Red Hat Enterprise Linux &nbsp;?&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/ubuntu/ubuntu-original.svg" width="18" height="18" alt=""> Ubuntu |
+| **Monitoring** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/prometheus/prometheus-original.svg" width="18" height="18" alt=""> Prometheus &nbsp;?&nbsp; <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/grafana/grafana-original.svg" width="18" height="18" alt=""> Grafana |
+| **Production support** | <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.17.0/icons/jira/jira-original.svg" width="18" height="18" alt=""> Jira &nbsp;?&nbsp; Incident triage, root cause analysis, change management |
 
 ## Experience
 
