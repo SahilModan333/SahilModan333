@@ -1,42 +1,46 @@
-﻿<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 248" width="960" height="248" role="img" aria-labelledby="title desc">
-  <title id="title">Sahil Modan · Cloud Operations</title>
-  <desc id="desc">Azure platform engineering illustrated as a delivery flow from source to release to operations.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 252" width="960" height="252" role="img" aria-labelledby="title desc">
+  <title id="title">Sahil Modan</title>
+  <desc id="desc">Animated blue and teal cloud infrastructure banner with a flowing network signal.</desc>
   <defs>
-    <linearGradient id="panel" x1="0" x2="1" y1="0" y2="1" gradientUnits="objectBoundingBox">
-      <stop stop-color="#122a3a"/>
-      <stop offset="1" stop-color="#080f1a"/>
-    </linearGradient>
-    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
-      <path d="M28 0H0V28" fill="none" stroke="#4d91a4" stroke-opacity=".17"/>
-    </pattern>
-    <clipPath id="edges"><rect width="960" height="248" rx="20"/></clipPath>
+    <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#071429"/><stop offset="1" stop-color="#102f54"/></linearGradient>
+    <linearGradient id="wire"><stop stop-color="#367bee"/><stop offset="1" stop-color="#54f2de"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#2c8ff4" stop-opacity=".4"/><stop offset="1" stop-color="#2c8ff4" stop-opacity="0"/></radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#8ab5e5" stroke-opacity=".14"/></pattern>
+    <clipPath id="frame"><rect width="960" height="252" rx="22"/></clipPath>
+    <style>
+      .trace { stroke-dasharray: 22 610; animation: flow 5s linear infinite; }
+      .back { animation-delay: -2.5s; }
+      .ring { transform-origin: 752px 126px; animation: ring 4s ease-out infinite; }
+      .ring2 { animation-delay: -2s; }
+      @keyframes flow { from { stroke-dashoffset: 632; } to { stroke-dashoffset: 0; } }
+      @keyframes ring { 0% { transform:scale(.68); opacity:.7; } 80%,100% { transform:scale(1.55); opacity:0; } }
+      @media (prefers-reduced-motion: reduce) { .trace, .ring { animation: none; } .ring { opacity:.22; } }
+    </style>
   </defs>
-  <g clip-path="url(#edges)">
-    <path d="M0 0h960v248H0z" fill="url(#panel)"/>
-    <path d="M464 0h496v248H464z" fill="url(#grid)"/>
-    <path d="M0 0h960" stroke="#65e6cf" stroke-width="5"/>
-    <path d="M464 33v182" stroke="#2c4859"/>
-    <g font-family="ui-monospace, Consolas, monospace">
-      <text x="43" y="57" fill="#75e8d3" font-size="16" letter-spacing="3">CLOUD OPERATIONS / AZURE</text>
-      <text x="43" y="116" fill="#f1f7fa" font-size="52" font-family="Segoe UI, Arial, sans-serif" font-weight="700">Sahil Modan</text>
-      <text x="45" y="159" fill="#a9c4d2" font-size="18">DevOps · SRE · Platform Engineering</text>
-      <text x="45" y="207" fill="#75e8d3" font-size="15">BENGALURU, INDIA</text>
-      <text x="504" y="57" fill="#a9c4d2" font-size="15" letter-spacing="2">FROM COMMIT TO PRODUCTION</text>
-      <g fill="#122a39" stroke="#488498">
-        <rect x="504" y="83" width="121" height="66" rx="8"/>
-        <rect x="649" y="83" width="121" height="66" rx="8"/>
-        <rect x="794" y="83" width="121" height="66" rx="8"/>
+  <g clip-path="url(#frame)">
+    <path d="M0 0h960v252H0z" fill="url(#bg)"/>
+    <path d="M0 0h960v252H0z" fill="url(#grid)"/>
+    <ellipse cx="746" cy="117" rx="326" ry="203" fill="url(#glow)"/>
+    <path d="M0 1h960" stroke="url(#wire)" stroke-width="3"/>
+    <g font-family="Consolas, monospace">
+      <text x="49" y="71" font-size="17" letter-spacing="3" fill="#77f3e2">AZURE CLOUD OPERATIONS</text>
+      <text x="45" y="139" font-family="Segoe UI, Arial, sans-serif" font-size="66" font-weight="750" fill="#f1f7ff">Sahil Modan</text>
+      <text x="49" y="184" font-size="20" fill="#bfd8f7">DevOps ? Cloud ? SRE ? Platform</text>
+    </g>
+    <g fill="none" stroke-linejoin="round" stroke-linecap="round">
+      <g stroke="#5290d0" stroke-width="2" opacity=".66">
+        <path d="M505 53h82l49 73h116l59-66h110"/>
+        <path d="M505 126h247l62 62h107"/>
+        <path d="M505 198h82l49-72h116l51-2h118"/>
       </g>
-      <g fill="#e1eff4" font-size="17" text-anchor="middle">
-        <text x="564.5" y="122">SOURCE</text>
-        <text x="709.5" y="122">RELEASE</text>
-        <text x="854.5" y="122">OPERATE</text>
+      <g stroke="url(#wire)" stroke-width="4">
+        <path class="trace" d="M505 53h82l49 73h116l59-66h110"/>
+        <path class="trace back" d="M505 198h82l49-72h116l62 62h107"/>
       </g>
-      <g fill="none" stroke="#75e8d3" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-        <path d="M630 116h14m-5-4 5 4-5 4m136-4h14m-5-4 5 4-5 4"/>
-        <path d="M854 154v28H565v-28m-4 5 4-5 4 5" stroke-opacity=".7"/>
-      </g>
-      <text x="709.5" y="208" fill="#a9c4d2" font-size="14" text-anchor="middle" letter-spacing="2">PRODUCTION FEEDBACK</text>
+      <g stroke="#67e7df" stroke-width="2"><circle class="ring" cx="752" cy="126" r="35"/><circle class="ring ring2" cx="752" cy="126" r="35"/></g>
+      <circle cx="752" cy="126" r="19" fill="#12395e" stroke="#7bfff0" stroke-width="2"/>
+      <path d="M744 127l5 5 10-12" stroke="#7bfff0" stroke-width="2.5"/>
+      <g fill="#4599e9"><circle cx="505" cy="53" r="4"/><circle cx="505" cy="126" r="4"/><circle cx="505" cy="198" r="4"/><circle cx="921" cy="60" r="4"/><circle cx="921" cy="124" r="4"/><circle cx="921" cy="188" r="4"/></g>
     </g>
   </g>
 </svg>
