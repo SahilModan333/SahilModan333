@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="278" viewBox="0 0 960 278" role="img" aria-labelledby="title desc">
+  <title id="title">Sahil Modan - Cloud operations, in motion</title>
+  <desc id="desc">An animated violet aurora and an orbital trail on a dark background.</desc>
+  <defs>
+    <linearGradient id="sky" x1="0%" y1="100%" x2="100%" y2="0%"><stop stop-color="#09081b"/><stop offset="1" stop-color="#201044"/></linearGradient>
+    <linearGradient id="spectrum"><stop stop-color="#ff91dd"/><stop offset=".5" stop-color="#a180ff"/><stop offset="1" stop-color="#72eaff"/></linearGradient>
+    <radialGradient id="aurora"><stop stop-color="#6b4cfb" stop-opacity=".75"/><stop offset="1" stop-color="#6b4cfb" stop-opacity="0"/></radialGradient>
+    <clipPath id="edges"><rect width="960" height="278" rx="22"/></clipPath>
+    <style>
+      .trail { stroke-dasharray: 70 840; animation: orbit 5.8s linear infinite; }
+      .trail2 { animation-delay: -2.9s; }
+      .light { animation: breathe 5s ease-in-out infinite alternate; }
+      .star { animation: twinkle 2.4s ease-in-out infinite alternate; }
+      .star2 { animation-delay: -1.2s; }
+      @keyframes orbit { from {stroke-dashoffset: 0} to {stroke-dashoffset: -910} }
+      @keyframes breathe { from {opacity:.43} to {opacity:.94} }
+      @keyframes twinkle { from {opacity:.35} to {opacity:1} }
+      @media (prefers-reduced-motion: reduce) { .trail,.light,.star { animation:none; } }
+    </style>
+  </defs>
+  <g clip-path="url(#edges)">
+    <rect width="960" height="278" fill="url(#sky)"/>
+    <ellipse class="light" cx="765" cy="132" rx="310" ry="193" fill="url(#aurora)"/>
+    <path d="M0 2h960" stroke="url(#spectrum)" stroke-width="3"/>
+    <g fill="none" transform="rotate(-19 743 140)">
+      <ellipse cx="743" cy="140" rx="180" ry="82" stroke="#a18be9" stroke-opacity=".5"/>
+      <ellipse cx="743" cy="140" rx="152" ry="59" stroke="#c4a8ff" stroke-opacity=".32"/>
+      <ellipse cx="743" cy="140" rx="121" ry="38" stroke="#d0a4ff" stroke-opacity=".28"/>
+      <ellipse class="trail" cx="743" cy="140" rx="180" ry="82" stroke="url(#spectrum)" stroke-width="4" stroke-linecap="round" pathLength="910"/>
+      <ellipse class="trail trail2" cx="743" cy="140" rx="152" ry="59" stroke="url(#spectrum)" stroke-width="3" stroke-linecap="round" pathLength="910"/>
+    </g>
+    <g fill="#e3d7ff">
+      <path class="star" d="M743 121l5 14 14 5-14 5-5 14-5-14-14-5 14-5z"/>
+      <path class="star star2" d="M886 54l2 7 7 2-7 2-2 7-2-7-7-2 7-2z"/>
+      <circle class="star" cx="850" cy="205" r="3"/>
+      <circle class="star star2" cx="629" cy="71" r="2.5"/>
+      <circle class="star" cx="903" cy="133" r="2.5"/>
+    </g>
+    <text x="54" y="83" fill="#bba8ff" font-family="Consolas, monospace" font-size="17" letter-spacing="4">CLOUD OPERATIONS, IN MOTION</text>
+    <text x="50" y="163" fill="#f8f4ff" font-family="Segoe UI, Arial, sans-serif" font-size="70" font-weight="750">Sahil Modan</text>
+    <path d="M55 207h213" stroke="url(#spectrum)" stroke-width="3" stroke-linecap="round"/>
+  </g>
+</svg>

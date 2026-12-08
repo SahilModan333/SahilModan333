@@ -1,14 +1,12 @@
-![Sahil Modan, Azure Cloud Operations](assets/cloud-operations.svg)
+![Sahil Modan, Azure Cloud Operations](assets/orbital-profile.svg)
 
 <div align="center">
 
 # Hi, I'm Sahil Modan
 
-### DevOps Engineer | Cloud Engineer | SRE | Platform Engineer
-
 **Engineering reliable infrastructure. Automating everything. Building for scale.**
 
-![Azure, AKS, Terraform and Docker ? CI/CD, automation and observability ? Production platforms that stay up](assets/focus-strip.svg)
+![Azure | AKS | Terraform | Docker; CI/CD | Automation | Observability](assets/animated-focus.svg)
 
 Open to DevOps / SRE / Cloud Engineering opportunities. Based in Bengaluru, India.
 
@@ -68,10 +66,6 @@ Supporting a production enterprise multi-tenant SaaS Master Data Management plat
 **Portfolio site** - [sahildevops.me](https://www.sahildevops.me/) and [github.com/SahilModan333/portfolio](https://github.com/SahilModan333/portfolio)
 
 Personal site for a Cloud Operations Engineer focused on Azure. Static React app built with Vite.
-
-**DevOps pipeline with Git Flow, Bamboo and Docker** - [github.com/SahilModan333/devops-pipeline-gitflow-bamboo-docker](https://github.com/SahilModan333/devops-pipeline-gitflow-bamboo-docker)
-
-A straightforward DevOps pipeline showing how code is managed with Git Flow, builds are automated with Bamboo, and applications are packaged with Docker, with full traceability from commit to deployment.
 
 **Production work summaries (Stibo Systems, not separate repositories)**
 
